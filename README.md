@@ -1,3 +1,3 @@
-#Project Deployed purely on vercel
-##Name: Printmate
-##URL: https://22printmate.vercel.app
+# Project Deployed purely on vercel
+## Name: Printmate
+## URL: https://22printmate.vercel.app
